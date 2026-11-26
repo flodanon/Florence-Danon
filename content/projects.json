@@ -229,10 +229,85 @@
       "category": "Activation"
     },
     {
+      "metrics": [
+        {
+          "value": "10",
+          "label": "épisodes recensés"
+        },
+        {
+          "value": "442 500",
+          "label": "vues cumulées — Modigliani"
+        },
+        {
+          "value": "428 000",
+          "label": "vues cumulées — Berthe Morisot"
+        }
+      ],
+      "headerSubtitle": "Rendre l’histoire de l’art accessible à de nouveaux publics.",
+      "galleryTitle": "La série en vidéo",
       "summary": "Incarné par Camille Jouneaux, créatrice de La Minute Culture, ce format éditorial a été conçu pour valoriser les partenariats avec de grandes institutions culturelles, telles que le musée du Louvre ou le musée d’Orsay, et susciter l’envie de se rendre au musée.\n\nÀ la croisée de la médiation culturelle et du divertissement, il réinvente le cours d’histoire de l’art en s’appuyant sur les codes des réseaux sociaux. Une approche accessible, pédagogique et décalée pour éveiller la curiosité et démocratiser l’accès à la culture.\n\nChaque épisode prend pour point de départ une œuvre issue des collections des institutions partenaires pour explorer plus largement l’univers de l’artiste, son style et le contexte historique dans lequel il s’inscrit.",
+      "headerVideo": "https://www.facebook.com/artetv/videos/906676106887179/",
+      "sections": [
+        {
+          "heading": "Dispositif",
+          "body": "Chaque épisode part d’une œuvre pour éclairer un artiste et son époque. Montage dynamique, motion design, diffusion Facebook, Twitter et Instagram, relais partenaires et relance à J+7."
+        },
+        {
+          "heading": "Partenaires et sujets",
+          "body": "Louvre (Altdorfer), Orangerie (Rousseau), LaM (Modigliani), Orsay (Morisot), Versailles (Rigaud), puis Arcimboldo, Léger, Picasso et Botticelli."
+        },
+        {
+          "heading": "Apprentissage",
+          "body": "Un test Facebook de trois heures a comparé deux versions de Modigliani : 1 300 vues à une minute sans générique contre 638 avec générique, pour des couvertures différentes. L’ouverture directe sur l’œuvre a été privilégiée."
+        }
+      ],
+      "headerImage": "/botticelli.jpg",
+      "resultNote": "Vues additionnées sur trois plateformes, selon leurs définitions respectives ; elles ne représentent pas des personnes uniques.",
+      "gallery": [
+        {
+          "title": "Albrecht Altdorfer",
+          "image": "/altdorfer.jpg",
+          "video": "https://www.facebook.com/artetv/posts/10159023865763945"
+        },
+        {
+          "title": "Henri Rousseau",
+          "image": "/rousseau.jpg",
+          "video": "https://www.facebook.com/artetv/posts/10159150335363945"
+        },
+        {
+          "title": "Modigliani",
+          "image": "/modigliani.jpg",
+          "video": "https://www.facebook.com/artetv/posts/10159212729998945"
+        },
+        {
+          "title": "Berthe Morisot",
+          "image": "/morisot.jpg",
+          "video": "https://www.facebook.com/artetv/posts/10159293302553945"
+        },
+        {
+          "title": "Hyacinthe Rigaud",
+          "image": "/rigaud.jpg",
+          "video": "https://www.facebook.com/artetv/posts/10159374891058945"
+        },
+        {
+          "title": "Arcimboldo",
+          "image": "/arcimboldo.jpg",
+          "video": "https://www.facebook.com/artetv/posts/10159443032228945"
+        },
+        {
+          "title": "Picasso (septembre)",
+          "image": "/picasso-septembre.jpg",
+          "video": "https://www.facebook.com/artetv/videos/186284353522174"
+        },
+        {
+          "title": "Botticelli",
+          "image": "/botticelli.jpg",
+          "video": "https://www.facebook.com/artetv/videos/906676106887179"
+        }
+      ],
       "role": "",
       "cover": "",
-      "title": "L’Art sans filtre — La Minute Culture",
+      "title": "L’Art sans filtre par La Minute Culture",
       "links": [
         {
           "label": "Albrecht Altdorfer — Facebook",
@@ -335,87 +410,12 @@
           "url": "https://www.instagram.com/p/CSKJk18IJS7/"
         }
       ],
+      "galleryIntro": "Choisissez un épisode pour charger la publication Facebook originale. Si le lecteur est indisponible, ouvrez la publication sur Facebook ou Instagram.",
       "caseSlug": "art-sans-filtre",
       "result": "Une série de 10 épisodes avec 442 500 vues cumulées pour celui de Modigliani et 428 000 pour celui de Berthe Morisot.",
       "year": "2020–2021",
       "company": "ARTE",
-      "category": "Influence",
-      "headerSubtitle": "Rendre l’histoire de l’art accessible à de nouveaux publics.",
-      "headerImage": "/botticelli.jpg",
-      "headerVideo": "https://www.facebook.com/artetv/videos/906676106887179/",
-      "metrics": [
-        {
-          "value": "10",
-          "label": "épisodes recensés"
-        },
-        {
-          "value": "442 500",
-          "label": "vues cumulées — Modigliani"
-        },
-        {
-          "value": "428 000",
-          "label": "vues cumulées — Berthe Morisot"
-        }
-      ],
-      "sections": [
-        {
-          "heading": "Dispositif",
-          "body": "Chaque épisode part d’une œuvre pour éclairer un artiste et son époque. Montage dynamique, motion design, diffusion Facebook, Twitter et Instagram, relais partenaires et relance à J+7."
-        },
-        {
-          "heading": "Partenaires et sujets",
-          "body": "Louvre (Altdorfer), Orangerie (Rousseau), LaM (Modigliani), Orsay (Morisot), Versailles (Rigaud), puis Arcimboldo, Léger, Picasso et Botticelli."
-        },
-        {
-          "heading": "Apprentissage",
-          "body": "Un test Facebook de trois heures a comparé deux versions de Modigliani : 1 300 vues à une minute sans générique contre 638 avec générique, pour des couvertures différentes. L’ouverture directe sur l’œuvre a été privilégiée."
-        }
-      ],
-      "galleryTitle": "La série en vidéo",
-      "galleryIntro": "Choisissez un épisode pour charger la publication Facebook originale. Si le lecteur est indisponible, ouvrez la publication sur Facebook ou Instagram.",
-      "gallery": [
-        {
-          "title": "Albrecht Altdorfer",
-          "image": "/altdorfer.jpg",
-          "video": "https://www.facebook.com/artetv/posts/10159023865763945"
-        },
-        {
-          "title": "Henri Rousseau",
-          "image": "/rousseau.jpg",
-          "video": "https://www.facebook.com/artetv/posts/10159150335363945"
-        },
-        {
-          "title": "Modigliani",
-          "image": "/modigliani.jpg",
-          "video": "https://www.facebook.com/artetv/posts/10159212729998945"
-        },
-        {
-          "title": "Berthe Morisot",
-          "image": "/morisot.jpg",
-          "video": "https://www.facebook.com/artetv/posts/10159293302553945"
-        },
-        {
-          "title": "Hyacinthe Rigaud",
-          "image": "/rigaud.jpg",
-          "video": "https://www.facebook.com/artetv/posts/10159374891058945"
-        },
-        {
-          "title": "Arcimboldo",
-          "image": "/arcimboldo.jpg",
-          "video": "https://www.facebook.com/artetv/posts/10159443032228945"
-        },
-        {
-          "title": "Picasso (septembre)",
-          "image": "/picasso-septembre.jpg",
-          "video": "https://www.facebook.com/artetv/videos/186284353522174"
-        },
-        {
-          "title": "Botticelli",
-          "image": "/botticelli.jpg",
-          "video": "https://www.facebook.com/artetv/videos/906676106887179"
-        }
-      ],
-      "resultNote": "Vues additionnées sur trois plateformes, selon leurs définitions respectives ; elles ne représentent pas des personnes uniques."
+      "category": "Influence"
     },
     {
       "summary": "Anniversaire conversationnel, quiz et contenus dédiés.",
@@ -442,19 +442,6 @@
       "category": "Performance"
     },
     {
-      "summary": "Recommandations de programmes par HugoDécrypte, Sally et SEB.",
-      "role": "",
-      "cover": "",
-      "title": "Ma Playlist ARTE",
-      "links": [],
-      "caseSlug": "ma-playlist-arte",
-      "result": "4 millions de vues et 155 000 engagements, selon le bilan de campagne.",
-      "year": "2024",
-      "company": "ARTE",
-      "category": "Influence",
-      "headerSubtitle": "Faire de la recommandation de programmes une expérience de marque.",
-      "headerImage": "",
-      "headerVideo": "",
       "metrics": [
         {
           "value": "4 M",
@@ -469,13 +456,26 @@
           "label": "commentaires positifs sur 500 analysés"
         }
       ],
+      "headerSubtitle": "Faire de la recommandation de programmes une expérience de marque.",
+      "summary": "Recommandations de programmes par HugoDécrypte, Sally et SEB.",
+      "headerVideo": "",
       "sections": [
         {
           "heading": "Dispositif",
           "body": "HugoDécrypte : vidéo sur TikTok, Shorts et Instagram en collaboration avec HugoDécrypte Pop. Sally : vidéo Instagram et TikTok. SEB : cinq écrans de stories Instagram."
         }
       ],
-      "resultNote": "Sur 500 commentaires analysés, 48 % concernent la marque ou ses produits et 52 % le contenu. 3 % sont négatifs. Le bilan met en évidence la pertinence de la recommandation incarnée."
+      "headerImage": "",
+      "resultNote": "Sur 500 commentaires analysés, 48 % concernent la marque ou ses produits et 52 % le contenu. 3 % sont négatifs. Le bilan met en évidence la pertinence de la recommandation incarnée.",
+      "role": "",
+      "cover": "",
+      "title": "Ma Playlist ARTE",
+      "links": [],
+      "caseSlug": "ma-playlist-arte",
+      "result": "4 millions de vues et 155 000 engagements, selon le bilan de campagne.",
+      "year": "2024",
+      "company": "ARTE",
+      "category": "Influence"
     },
     {
       "summary": "Couverture culturelle, créateurs et amplification paid.",
@@ -586,19 +586,6 @@
       "category": "Activation"
     },
     {
-      "summary": "Amplifier le lancement de la série documentaire et développer les audiences d’ARTE.",
-      "role": "",
-      "cover": "",
-      "title": "DJ Mehdi : Made in France",
-      "links": [],
-      "caseSlug": "dj-mehdi",
-      "result": "",
-      "year": "2024",
-      "company": "ARTE",
-      "category": "Performance",
-      "headerSubtitle": "Faire émerger une série documentaire musicale auprès de publics complémentaires.",
-      "headerImage": "",
-      "headerVideo": "",
       "metrics": [
         {
           "value": "40",
@@ -613,6 +600,9 @@
           "label": "plateformes : Meta et TikTok"
         }
       ],
+      "headerSubtitle": "Faire émerger une série documentaire musicale auprès de publics complémentaires.",
+      "summary": "Amplifier le lancement de la série documentaire et développer les audiences d’ARTE.",
+      "headerVideo": "",
       "sections": [
         {
           "heading": "Dispositif",
@@ -623,7 +613,17 @@
           "body": "Bandes-annonces, extraits, teasers, formats verticaux et carrés, visuels fixes avec appel à l’action. Adaptation aux usages de Meta et TikTok."
         }
       ],
-      "resultNote": "Les chiffres présentés décrivent le dispositif prévu, non les performances finales."
+      "headerImage": "",
+      "resultNote": "Les chiffres présentés décrivent le dispositif prévu, non les performances finales.",
+      "role": "",
+      "cover": "",
+      "title": "DJ Mehdi : Made in France",
+      "links": [],
+      "caseSlug": "dj-mehdi",
+      "result": "",
+      "year": "2024",
+      "company": "ARTE",
+      "category": "Performance"
     }
   ]
 }
