@@ -243,22 +243,22 @@
           "label": "vues cumulées — Berthe Morisot"
         }
       ],
-      "headerSubtitle": "Rendre l’histoire de l’art accessible à de nouveaux publics.",
+      "headerSubtitle": "Rendre l’histoire de l’art accessible à de nouveaux publics. \n",
       "galleryTitle": "La série en vidéo",
-      "summary": "Incarné par Camille Jouneaux, créatrice de La Minute Culture, ce format éditorial a été conçu pour valoriser les partenariats avec de grandes institutions culturelles, telles que le musée du Louvre ou le musée d’Orsay, et susciter l’envie de se rendre au musée.\n\nÀ la croisée de la médiation culturelle et du divertissement, il réinvente le cours d’histoire de l’art en s’appuyant sur les codes des réseaux sociaux. Une approche accessible, pédagogique et décalée pour éveiller la curiosité et démocratiser l’accès à la culture.\n\nChaque épisode prend pour point de départ une œuvre issue des collections des institutions partenaires pour explorer plus largement l’univers de l’artiste, son style et le contexte historique dans lequel il s’inscrit.",
+      "summary": "Incarné par Camille Jouneaux, créatrice de La Minute Culture, ce format éditorial a été conçu pour valoriser les partenariats avec de grandes institutions culturelles, telles que le musée du Louvre ou le musée d’Orsay et susciter l’envie de se rendre au musée.\n\nÀ la croisée de la médiation culturelle et du divertissement, il réinvente le cours d’histoire de l’art en s’appuyant sur les codes des réseaux sociaux. Une approche accessible, pédagogique et décalée pour éveiller la curiosité et démocratiser l’accès à la culture.\n\nChaque épisode prend pour point de départ une œuvre issue des collections des institutions partenaires pour explorer plus largement l’univers de l’artiste, son style et le contexte historique dans lequel il s’inscrit.",
       "headerVideo": "https://www.facebook.com/artetv/videos/906676106887179/",
       "sections": [
         {
-          "heading": "Dispositif",
-          "body": "Chaque épisode part d’une œuvre pour éclairer un artiste et son époque. Montage dynamique, motion design, diffusion Facebook, Twitter et Instagram, relais partenaires et relance à J+7."
+          "heading": "Le dispositif",
+          "body": "Un dispositif éditorial et de diffusion pensé pour maximiser la visibilité du format et valoriser les partenariats culturels.\n\n-Un concept éditorial fort : chaque épisode s’appuie sur une œuvre pour décrypter l’univers d’un artiste et son époque.\nUne réalisation adaptée aux usages sociaux : montage dynamique et motion design au service de la narration et de la rétention de l’audience.\nUne stratégie de diffusion multicanale : déploiement sur Facebook, Twitter et Instagram.\nUn dispositif d’amplification : mobilisation des communautés des institutions culturelles grâce aux relais partenaires et à une relance éditoriale à J+7 pour prolonger la durée de vie des contenus."
         },
         {
-          "heading": "Partenaires et sujets",
-          "body": "Louvre (Altdorfer), Orangerie (Rousseau), LaM (Modigliani), Orsay (Morisot), Versailles (Rigaud), puis Arcimboldo, Léger, Picasso et Botticelli."
+          "heading": "Partenaires",
+          "body": "Le Louvre, le musée de l'Orangerie, le LaM, le musée d'Orsay, le Chateau de Versailles ..."
         },
         {
           "heading": "Apprentissage",
-          "body": "Un test Facebook de trois heures a comparé deux versions de Modigliani : 1 300 vues à une minute sans générique contre 638 avec générique, pour des couvertures différentes. L’ouverture directe sur l’œuvre a été privilégiée."
+          "body": "Dans une démarche d’optimisation du format, un A/B testing a été mis en place sur Facebook afin d’identifier les leviers de rétention de l’audience.\n\nMené sur une durée de trois heures, le test a comparé deux versions de l’épisode consacré à Modigliani, avec et sans générique, ainsi que des visuels de couverture différents.\n\nLa version sans générique a généré 1 300 vues à une minute, contre 638 pour la version avec générique, soit deux fois plus de vues à une minute.\n\nCes résultats ont orienté les choix éditoriaux vers une entrée directe dans le sujet, privilégiant une immersion immédiate dans l’œuvre."
         }
       ],
       "headerImage": "/botticelli.jpg",
@@ -305,7 +305,7 @@
           "video": "https://www.facebook.com/artetv/videos/906676106887179"
         }
       ],
-      "role": "",
+      "role": "Coproduction ARTE x Urbania",
       "cover": "",
       "title": "L’Art sans filtre par La Minute Culture",
       "links": [
