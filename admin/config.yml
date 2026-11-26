@@ -1,7 +1,7 @@
 backend:
   name: github
   repo: flodanon/Florence-Danon
-  branch: v8-cms
+  branch: main
   base_url: https://api.netlify.com
   auth_endpoint: auth
 locale: fr
