@@ -1,0 +1,39 @@
+backend:
+  name: github
+  repo: flodanon/Florence-Danon
+  branch: v8-cms
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+locale: fr
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+collections:
+  - name: portfolio
+    label: Portfolio
+    files:
+      - name: projects
+        label: Projets
+        file: content/projects.json
+        format: json
+        fields:
+          - name: projects
+            label: Projets
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {name: title, label: Titre, widget: string}
+              - {name: company, label: Entreprise, widget: string}
+              - {name: year, label: Année, widget: string}
+              - {name: category, label: Expertise, widget: string}
+              - {name: summary, label: Description, widget: text}
+              - {name: role, label: Contribution, widget: text, required: false}
+              - {name: result, label: Résultats, widget: text, required: false}
+              - {name: cover, label: Visuel, widget: image, required: false}
+              - {name: caseSlug, label: Page existante (identifiant), widget: string, required: false}
+              - name: links
+                label: Publications et vidéos
+                widget: list
+                required: false
+                fields:
+                  - {name: label, label: Libellé, widget: string}
+                  - {name: url, label: URL, widget: string}
