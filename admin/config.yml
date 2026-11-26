@@ -37,3 +37,31 @@ collections:
                 fields:
                   - {name: label, label: Libellé, widget: string}
                   - {name: url, label: URL, widget: string}
+              - {name: headerSubtitle, label: Accroche du header, widget: text, required: false}
+              - {name: headerImage, label: Image du header, widget: image, required: false}
+              - {name: headerVideo, label: URL vidéo Facebook du header, widget: string, required: false}
+              - name: metrics
+                label: Chiffres clés
+                widget: list
+                required: false
+                fields:
+                  - {name: value, label: Chiffre, widget: string}
+                  - {name: label, label: Légende, widget: string}
+              - name: sections
+                label: Rubriques détaillées
+                widget: list
+                required: false
+                fields:
+                  - {name: heading, label: Titre, widget: string}
+                  - {name: body, label: Texte, widget: text}
+              - {name: resultNote, label: Précisions sur les résultats, widget: text, required: false}
+              - {name: galleryTitle, label: Titre de la galerie, widget: string, required: false}
+              - {name: galleryIntro, label: Introduction de la galerie, widget: text, required: false}
+              - name: gallery
+                label: Miniatures et vidéos
+                widget: list
+                required: false
+                fields:
+                  - {name: title, label: Titre, widget: string}
+                  - {name: image, label: Miniature, widget: image, required: false}
+                  - {name: video, label: URL Facebook, widget: string, required: false}
